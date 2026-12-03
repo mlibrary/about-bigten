@@ -26,12 +26,12 @@ Big Ten Open Books is supported by institutions from all over North America and 
 <div class="row">
     <div class="col-md-5">
       <ul>
-        <li><a href="https://iupress.org/">Indiana University Press</a></li>
-        <li><a href="https://msupress.org">Michigan State University Press</a></li>
-        <li><a href="https://nupress.northwestern.edu/">Northwestern University Press</a></li>
-        <li><a href="https://ohiostatepress.org/">The Ohio State University Press</a></li>
-        <li><a href="https://www.psupress.org/">Penn State University Press</a></li>
-        <li><a href="https://www.press.purdue.edu/">Purdue University Press</a></li>
+        <li>Appalachian State</li>
+        <li>Arizona State University</li>
+        <li>Bryn Mawr College</li>
+        <li>Connecticut College</li>
+        <li>Eastern Washington University</li>
+        <li>Georgetown University</li>
       </ul>
     </div>
     <div class="col-md-5">
