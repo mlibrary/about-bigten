@@ -52,6 +52,6 @@ This collection explores humanity's environmental impact through conservation, s
 
 **Interested in sponsoring a book from one of these collections?** 
 
-Take a look at [the list of titles available to sponsor](https://docs.google.com/spreadsheets/d/1ric6_P3u456JbwnXoAD_ias0qLEL7uM2bvOBuBQtY4c/edit?usp=sharing), make your selection and then click the button below.
+Take a look at [the list of titles available to sponsor](https://docs.google.com/spreadsheets/d/1ric6_P3u456JbwnXoAD_ias0qLEL7uM2bvOBuBQtY4c/edit?usp=sharing), make your selection and then click the button below: send us the details of which ones you'd like to sponsor. The project team and our partners at Lyrasis will be in touch with next steps.
 
-<p><a class="btn btn-secondary btn-lg mb-3" href="https://forms.gle/Syzt31PM3n3haf628">Fill in this simple form to Sponsor a Book</a></p>
+<p><a class="btn btn-secondary btn-lg mb-3" href="mailto:um208697@umich.edu">Send us an email to Sponsor a Book</a></p>
