@@ -32,15 +32,46 @@ Big Ten Open Books is supported by institutions from all over North America and 
         <li>Connecticut College</li>
         <li>Eastern Washington University</li>
         <li>Georgetown University</li>
+<li>Harvard University</li>
+      <li>Hebrew University of Jerusalem</li>
+      <li>Hope College</li>
+      <li>Humboldt University</li>
+      <li>Indiana University - Bloomington</li>
+      <li>Indiana University - Northwest</li>
+      <li>Johns Hopkins University</li>
+      <li>Michigan State University</li>
+      <li>Northern Michigan University</li>
+      <li>Penn State University</li>
+      <li>Purdue University</li>
+      <li>Simpson College</li>
+      <li>Spelman College</li>
+      <li>St. Mary's University of Minnesota</li>
+      <li>SUNY Brockport</li>
       </ul>
     </div>
     <div class="col-md-5">
       <ul>
-        <li><a href="https://www.press.uillinois.edu/">University of Illinois Press</a></li>
-        <li><a href="https://www.press.umich.edu">University of Michigan Press</a></li>
-        <li><a href="https://www.upress.umn.edu">University of Minnesota Press</a></li>
-        <li><a href="https://www.nebraskapress.unl.edu">University of Nebraska Press</a></li>
-        <li><a href="https://uwpress.wisc.edu">University of Wisconsin Press</a></li>
+        <li>The Ohio State University</li>
+      <li>U.S. Justice Department</li>
+      <li>Cambridge University</li>
+      <li>University of Calgary</li>
+      <li>University of California - Berkeley</li>
+      <li>University of California - Irvine</li>
+      <li>University of California - Los Angeles</li>
+      <li>University of California - Merced</li>
+      <li>University of California - Riverside</li>
+      <li>University of California - San Diego</li>
+      <li>University of California - Santa Barbara</li>
+      <li>University of California - Santa Cruz</li>
+      <li>University of Chicago</li>
+      <li>University of Illinois - Urbana-Champaign</li>
+      <li>University of Iowa</li>
+      <li>University of Michigan</li>
+      <li>University of Minnesota</li>
+      <li>University of Washington</li>
+      <li>University of Wisconsin - Madison</li>
+      <li>Wayne State University</li>
+      <li>Western Michigan University</li>
       </ul>
     </div>
 </div>
