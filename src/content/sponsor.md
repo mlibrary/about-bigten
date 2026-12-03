@@ -23,7 +23,7 @@ To fund an OA book right now, click on the button above and send us the details 
 
 Big Ten Open Books is supported by institutions from all over North America and beyond. We're grateful to every organization that has invested in creating open access editions from previously-closed backlist that can now be read and reused by anyone, anywhere:
 
-div class="row">
+<div class="row">
 
   <div class="col-md-5">
 
