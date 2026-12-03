@@ -24,6 +24,29 @@ To fund an OA book right now, click on the button above and send us the details 
 Big Ten Open Books is supported by institutions from all over North America and beyond. We're grateful to every organization that has invested in creating open access editions from previously-closed backlist that can now be read and reused by anyone, anywhere:
 
 <div class="row">
+    <div class="col-md-5">
+      <ul>
+        <li><a href="https://iupress.org/">Indiana University Press</a></li>
+        <li><a href="https://msupress.org">Michigan State University Press</a></li>
+        <li><a href="https://nupress.northwestern.edu/">Northwestern University Press</a></li>
+        <li><a href="https://ohiostatepress.org/">The Ohio State University Press</a></li>
+        <li><a href="https://www.psupress.org/">Penn State University Press</a></li>
+        <li><a href="https://www.press.purdue.edu/">Purdue University Press</a></li>
+      </ul>
+    </div>
+    <div class="col-md-5">
+      <ul>
+        <li><a href="https://www.press.uillinois.edu/">University of Illinois Press</a></li>
+        <li><a href="https://www.press.umich.edu">University of Michigan Press</a></li>
+        <li><a href="https://www.upress.umn.edu">University of Minnesota Press</a></li>
+        <li><a href="https://www.nebraskapress.unl.edu">University of Nebraska Press</a></li>
+        <li><a href="https://uwpress.wisc.edu">University of Wisconsin Press</a></li>
+      </ul>
+    </div>
+</div>
+
+
+<div class="row">
 
   <div class="col-md-5">
 
